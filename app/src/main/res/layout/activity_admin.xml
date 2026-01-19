@@ -1,0 +1,118 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New Question"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1E1E1E"
+            android:layout_marginBottom="28dp" />
+
+        <EditText
+            android:id="@+id/edtCategory"
+            android:hint="Category"
+            android:background="@android:drawable/edit_text"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp"
+            android:textColorHint="#888"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/edtQuestion"
+            android:hint="Question"
+            android:background="@android:drawable/edit_text"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp"
+            android:textColorHint="#888"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/edtOption1"
+            android:hint="Option 1"
+            android:background="@android:drawable/edit_text"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp"
+            android:textColorHint="#888"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/edtOption2"
+            android:hint="Option 2"
+            android:background="@android:drawable/edit_text"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp"
+            android:textColorHint="#888"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/edtOption3"
+            android:hint="Option 3"
+            android:background="@android:drawable/edit_text"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp"
+            android:textColorHint="#888"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/edtOption4"
+            android:hint="Option 4"
+            android:background="@android:drawable/edit_text"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp"
+            android:textColorHint="#888"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/edtAnswerIndex"
+            android:hint="Correct Answer Index (0-3)"
+            android:inputType="number"
+            android:background="@android:drawable/edit_text"
+            android:padding="14dp"
+            android:layout_marginBottom="24dp"
+            android:textColorHint="#888"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:text="💾 Save Question"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#9DB53F"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:minHeight="48dp"
+            android:minWidth="200dp"
+            android:elevation="6dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp" />
+
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#90A6E6"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    >
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:background="#90A6E6">
+
+        <!-- Header Image or Logo -->
+        <ImageView
+            android:id="@+id/imageViewLogo"
+            android:src="@drawable/app_logo"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="32dp"
+        android:contentDescription="App Logo"
+        android:scaleType="centerCrop"
+      />
+
+        <!-- Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="24dp"
+            android:layout_marginTop="24dp"
+            android:elevation="4dp"
+            android:clipToOutline="true">
+
+            <EditText
+                android:id="@+id/editTextName"
+                android:hint="Full Name"
+                android:inputType="textPersonName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:minHeight="48dp"
+                android:backgroundTint="#6200EE"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/editTextEmail"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textSize="16sp"
+                android:minHeight="48dp"
+                android:backgroundTint="#6200EE"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/editTextPassword"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textSize="16sp"
+                android:minHeight="48dp"
+                android:backgroundTint="#6200EE"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/buttonRegister"
+                android:text="Register"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:textSize="16sp"
+                android:backgroundTint="#549B65"
+                android:textColor="#FFFFFF"
+                android:minHeight="48dp"
+                android:padding="12dp"
+                />
+
+            <Button
+                android:id="@+id/buttonLogin"
+                android:text="Already have an account? Login"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textSize="14sp"
+                android:textColor="#DEBA60"
+                android:minHeight="48dp"
+                android:padding="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
